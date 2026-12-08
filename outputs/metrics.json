@@ -1,0 +1,127 @@
+{
+  "customers": 64000,
+  "duplicates_kept": 6562,
+  "max_abs_smd": 0.01532062835726887,
+  "average_effect_all": {
+    "visit": {
+      "emailed": 0.16704923408441466,
+      "control": 0.10616727682343002,
+      "uplift": 0.06088195726098464,
+      "low": 0.0554385735063783,
+      "high": 0.06632534101559097
+    },
+    "conversion": {
+      "emailed": 0.010680657703658593,
+      "control": 0.005726086548390125,
+      "uplift": 0.004954571155268468,
+      "low": 0.0035484014558122114,
+      "high": 0.006360740854724724
+    },
+    "spend": {
+      "emailed": 1.2495854218391345,
+      "control": 0.6527893551112361,
+      "uplift": 0.5967960667278983,
+      "low": 0.37618995145704,
+      "high": 0.8174021819987567
+    }
+  },
+  "training_customers": 44800,
+  "holdout_customers": 19200,
+  "holdout_top30_customers": 5760,
+  "campaign_list": 19200,
+  "chosen_base_model": "Logistic regression",
+  "cv_qini_area": {
+    "Logistic regression": 0.004097865279629593,
+    "Random forest": 0.00276553302970444,
+    "Gradient boosting": 0.0021599271886539794
+  },
+  "rule_features": [
+    "womens",
+    "mens"
+  ],
+  "holdout_average_uplift": 0.060983344486002164,
+  "holdout_average_uplift_ci": [
+    0.05104618499536821,
+    0.07092050397663612
+  ],
+  "holdout_mean_predicted_uplift": 0.06006454110951997,
+  "holdout_mean_p_model_1": 0.16660767881429625,
+  "holdout_mean_p_model_2": 0.10654313770477628,
+  "top3_minus_bottom3_deciles": {
+    "estimate": 0.0490158224912083,
+    "low": 0.0220997285397987,
+    "high": 0.07593191644261789
+  },
+  "qini_area": {
+    "model": 0.006453815019249456,
+    "rule": 0.006371920748952829
+  },
+  "qini_coefficient": {
+    "by_hand": 0.05146804987530257,
+    "scikit_uplift": 0.051468049875302485
+  },
+  "per_1000_emails": {
+    "random_visit": {
+      "estimate": 60.98334448600217,
+      "low": 50.94539322078853,
+      "high": 71.01708734840999
+    },
+    "random_spend": {
+      "estimate": 549.5531018367561,
+      "low": 146.04951926743917,
+      "high": 943.334414556352
+    },
+    "model_visit": {
+      "estimate": 81.36183205860092,
+      "low": 60.422008310551014,
+      "high": 101.16313316767412
+    },
+    "model_spend": {
+      "estimate": 395.62421074282804,
+      "low": -423.89292868844797,
+      "high": 1291.402124635456
+    },
+    "rule_visit": {
+      "estimate": 82.4321531891445,
+      "low": 62.26572034568739,
+      "high": 100.86477169303008
+    },
+    "rule_spend": {
+      "estimate": 762.7688903430226,
+      "low": 62.63897744682394,
+      "high": 1478.8740846313976
+    },
+    "model_gain_visit": {
+      "estimate": 20.37848757259876,
+      "low": 4.1970821275854835,
+      "high": 36.022954966960754
+    },
+    "rule_gain_visit": {
+      "estimate": 21.448808703142337,
+      "low": 4.923803128416419,
+      "high": 36.86017701463218
+    },
+    "model_minus_rule_visit": {
+      "estimate": -1.070321130543575,
+      "low": -16.592683294988614,
+      "high": 15.057632260881824
+    },
+    "model_gain_spend": {
+      "estimate": -153.92889109392803,
+      "low": -817.4187950534518,
+      "high": 554.7652570943965
+    },
+    "rule_gain_spend": {
+      "estimate": 213.21578850626645,
+      "low": -377.24464938998113,
+      "high": 840.285990579486
+    },
+    "model_minus_rule_spend": {
+      "estimate": -367.1446796001945,
+      "low": -1035.5861494431165,
+      "high": 316.39969825191343
+    }
+  },
+  "report_words": 235,
+  "seed": 42
+}

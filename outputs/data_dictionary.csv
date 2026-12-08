@@ -1,0 +1,13 @@
+,role,meaning,type,missing,unique,values
+recency,Feature,Months since the last purchase,int64,0,12,1 to 12
+history_segment,Feature (same information as history),Band of past-year spend,str,0,7,"1) $0 - $100, 2) $100 - $200, 3) $200 - $350 ..."
+history,Feature,Dollars spent in the past year,float64,0,34833,29.99 to 3345.93
+mens,Feature,1 = bought men's merchandise in the past year,int64,0,2,0 to 1
+womens,Feature,1 = bought women's merchandise in the past year,int64,0,2,0 to 1
+zip_code,Feature,"Type of area: urban, suburban or rural",str,0,3,"Rural, Surburban, Urban"
+newbie,Feature,1 = new customer in the past twelve months,int64,0,2,0 to 1
+channel,Feature,Channel used for past purchases,str,0,3,"Multichannel, Phone, Web"
+segment,Experiment arm,"Which email was sent, if any",str,0,3,"Mens E-Mail, No E-Mail, Womens E-Mail"
+visit,"Outcome, modelled",1 = visited the site in the following two weeks,int64,0,2,0 to 1
+conversion,"Outcome, never a feature",1 = bought in the following two weeks,int64,0,2,0 to 1
+spend,"Outcome, never a feature",Dollars spent in the following two weeks,float64,0,429,0 to 499
